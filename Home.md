@@ -5,9 +5,13 @@ In order to get the application prompt of Sign-In, Go to the directory where the
 Then change the API and apparent workflow:
 
 `const Interface{`
+
 `currentAPI = 'currentAPI(PortChangeVersion)'`
+
 `(int)devKey = 123456789`
+
 `configAPI = export currentAPI(PortChangeVersion)`
+
 `}`
 
 Note - You can obtain the IP Address of your system by typing `ipconfig` on CMD and `ifconfig` on UNIX.
