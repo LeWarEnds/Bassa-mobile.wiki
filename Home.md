@@ -3,14 +3,17 @@ Development Workflow Example:
 1) In order to get in the Application, the first step is to Sign/Log-in to the server's basement. 
 In order to get the application prompt of Sign-In, Go to the directory where the root version of basement file is located.
 Then change the API and apparent workflow:
+
 `const Interface{`
 `currentAPI = 'currentAPI(PortChangeVersion)'`
 `(int)devKey = 123456789`
 `configAPI = export currentAPI(PortChangeVersion)`
 `}`
+
 Note - You can obtain the IP Address of your system by typing `ipconfig` on CMD and `ifconfig` on UNIX.
 
 2) Implementation of Sign In Interface:
+
 `{`
     `class SignIn{`
         `SignIn API = currentAPI(const *devKey)`
@@ -19,7 +22,9 @@ Note - You can obtain the IP Address of your system by typing `ipconfig` on CMD 
 `export default ndevFunction(devKey[portConfig = 8.0.8.0])`
 `}` 
 
+
 3) Implementation of Navigation Routes: 
+
 `{`
     `i == compEntered`
     `Navigation = PortChangeNumber(trackRoute = 8.0.8.0)`
@@ -35,6 +40,7 @@ Note - You can obtain the IP Address of your system by typing `ipconfig` on CMD 
 `}`
 
 4)Sign In constants required at the time of conceptions:
+
   `export const actionTypes ={
   SIGN_IN_USER:'USER_SIGN_IN'
   AUTHENTICATION_FAIL:'AUTHENTICATION_FAIL'
@@ -62,11 +68,13 @@ export function setVisibilityFilter(filter) {
 }`
 
 6) API Services as to be the constant lock:
+
 `import APIBuilder from '../helpers/APIBuilder';
 import { prepareRequestBody } from '../helpers/utils';
 const signIn = credentials => APIBuilder.API.post('/api/login', prepareRequestBody(credentials));`
 
 7) Async Process if the service broke up: (optional)
+
 `function *API = devKey(ops);
 if(devKey(ops)) == serviceAdopt;
 SignAPI[i] => this(int apparentIPAddress != APIBuilder)
