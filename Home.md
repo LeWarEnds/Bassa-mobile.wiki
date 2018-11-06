@@ -19,11 +19,17 @@ Note - You can obtain the IP Address of your system by typing `ipconfig` on CMD 
 2) Implementation of Sign In Interface:
 
 `{`
-    `class SignIn{`
-        `SignIn API = currentAPI(const *devKey)`
-        `return API(export &currentAPI)`
-    `}`
+    
+`class SignIn{`
+        
+`SignIn API = currentAPI(const *devKey)`
+        
+`return API(export &currentAPI)`
+    
+`}`
+
 `export default ndevFunction(devKey[portConfig = 8.0.8.0])`
+
 `}` 
 
 
